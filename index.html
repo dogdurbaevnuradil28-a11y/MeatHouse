@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru" itemscope itemtype="https://schema.org/Restaurant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meat House Steak - лучший стейк-хаус в Бишкеке. Свежие стейки, уютная атмосфера, бронирование столиков.">
+    <meta name="keywords" content="стейк, мясо, ресторан, Бишкек, бронирование, меню">
+    <meta name="author" content="Meat House Steak">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Meat House Steak - Лучшие стейки в Бишкеке">
+    <meta property="og:description" content="Уютный стейк-хаус с традиционной кухней">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+    <meta property="og:url" content="https://meathouse.steak">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://meathouse.steak">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥩</text></svg>">
+    <title>Meat House Steak - Лучшие стейки в Бишкеке</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Skip links for accessibility -->
+    <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+    <a href="#navigation" class="skip-link">Перейти к навигации</a>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <i class="fas fa-utensils"></i>
+            <p>Загрузка Meat House Steak...</p>
+        </div>
+    </div>
+
+    <header role="banner">
+        <nav id="navigation" role="navigation" aria-label="Основная навигация">
+            <ul>
+                <li><a href="#home" aria-label="Главная страница">Главная</a></li>
+                <li><a href="#menu" aria-label="Меню ресторана">Меню</a></li>
+                <li><a href="#about" aria-label="О ресторане">О нас</a></li>
+                <li><a href="#gallery" aria-label="Галерея блюд">Галерея</a></li>
+                <li><a href="#reviews" aria-label="Отзывы гостей">Отзывы</a></li>
+                <li><a href="#contacts" aria-label="Контактная информация">Контакты</a></li>
+                <li><a href="#booking" aria-label="Бронирование столика">Бронирование</a></li>
+                <li><a href="#cart" aria-label="Корзина">Корзина <span class="cart-count" aria-label="Количество товаров в корзине">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Главная секция -->
+        <section id="home" aria-labelledby="home-title">
+            <h1 id="home-title">Добро пожаловать в <span itemprop="name">Meat House Steak</span></h1>
+            <div class="hero-content">
+                <p>Лучшие стейки в Бишкеке с 2020 года</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn-primary" aria-label="Посмотреть меню">Посмотреть меню</a>
+                    <a href="#booking" class="btn-secondary" aria-label="Забронировать столик">Забронировать столик</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Меню -->
+        <section id="menu" aria-labelledby="menu-title">
+            <h2 id="menu-title">Наше меню</h2>
+            <div class="menu-filters" role="tablist" aria-label="Фильтры меню">
+                <button class="filter-btn active" data-filter="all" role="tab">Все</button>
+                <button class="filter-btn" data-filter="steaks" role="tab">Стейки</button>
+                <button class="filter-btn" data-filter="sides" role="tab">Гарниры</button>
+                <button class="filter-btn" data-filter="salads" role="tab">Салаты</button>
+                <button class="filter-btn" data-filter="drinks" role="tab">Напитки</button>
+                <button class="filter-btn" data-filter="desserts" role="tab">Десерты</button>
+            </div>
+            <div class="menu-items" role="tabpanel" aria-labelledby="menu-title">
+                <!-- Пункты меню добавляются динамически -->
+            </div>
+        </section>
+
+        <!-- О нас -->
+        <section id="about" aria-labelledby="about-title" itemscope itemtype="https://schema.org/AboutPage">
+            <h2 id="about-title">О нас</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><span itemprop="description">Meat House Steak - это уютное место, где вы можете насладиться лучшими стейками и традиционной кухней. Мы предлагаем свежие ингредиенты, домашнюю атмосферу и отличное обслуживание. Посетите нас и откройте для себя новые вкусы!</span></p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-leaf" aria-hidden="true"></i>
+                            <h3>Свежие продукты</h3>
+                            <p>Только качественное мясо от проверенных поставщиков</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-utensils" aria-hidden="true"></i>
+                            <h3>Профессиональные повара</h3>
+                            <p>Опытные шеф-повара с многолетним стажем</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                            <h3>Быстрое обслуживание</h3>
+                            <p>Ваше время для нас ценно</p>
+                        </div>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Интерьер ресторана Meat House Steak" itemprop="image">
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section id="gallery" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Галерея</h2>
+            <div class="gallery" role="img" aria-label="Галерея блюд и интерьера ресторана">
+                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Сочный стейк рибай на тарелке" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Нежный стейк филе-миньон" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1558030006-450675393462?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Классический стейк ти-бон" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Хрустящий картофель фри" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Свежий салат Цезарь" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Бутылка красного вина" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section id="reviews" aria-labelledby="reviews-title">
+            <h2 id="reviews-title">Отзывы наших гостей</h2>
+            <div class="reviews" itemscope itemtype="https://schema.org/Review">
+                <div class="review" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                    <div class="review-header">
+                        <div class="stars" aria-label="5 звезд">
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                        </div>
+                        <cite itemprop="author">Анна К.</cite>
+                    </div>
+                    <p itemprop="reviewBody">"Отличное место! Стейки просто потрясающие, а атмосфера очень уютная. Обязательно вернусь еще!"</p>
+                    <meta itemprop="reviewRating" content="5">
+                </div>
+                <div class="review" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                    <div class="review-header">
+                        <div class="stars" aria-label="5 звезд">
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                        </div>
+                        <cite itemprop="author">Михаил П.</cite>
+                    </div>
+                    <p itemprop="reviewBody">"Лучший стейк-хаус в городе! Профессиональное обслуживание и невероятные вкусы. Рекомендую всем гурманам!"</p>
+                    <meta itemprop="reviewRating" content="5">
+                </div>
+                <div class="review" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                    <div class="review-header">
+                        <div class="stars" aria-label="4 звезды">
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="far fa-star" aria-hidden="true"></i>
+                        </div>
+                        <cite itemprop="author">Елена С.</cite>
+                    </div>
+                    <p itemprop="reviewBody">"Очень вкусно и атмосферно. Цены соответствуют качеству. Единственное, иногда приходится ждать столика."</p>
+                    <meta itemprop="reviewRating" content="4">
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" aria-labelledby="contacts-title" itemscope itemtype="https://schema.org/ContactPage">
+            <h2 id="contacts-title">Контакты</h2>
+            <div class="contacts-content">
+                <div class="contact-info">
+                    <div class="contact-item" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <div>
+                            <h3>Адрес</h3>
+                            <p><span itemprop="streetAddress">ул. Ленина, 10</span>, <span itemprop="addressLocality">Бишкек</span>, <span itemprop="addressCountry">Кыргызстан</span></p>
+                        </div>
+                    </div>
+                    <div class="contact-item" itemprop="telephone">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <div>
+                            <h3>Телефон</h3>
+                            <p><a href="tel:+996555123456" aria-label="Позвонить в ресторан">+996 555 123 456</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item" itemprop="email">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@meathouse.steak" aria-label="Написать email">info@meathouse.steak</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item" itemprop="openingHours">
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        <div>
+                            <h3>Часы работы</h3>
+                            <p> Ежедневно: 10:00 - 24:00</p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contact-form" aria-labelledby="contact-form-title">
+                    <h3 id="contact-form-title">Свяжитесь с нами</h3>
+                    <input type="text" placeholder="Ваше имя" required aria-label="Ваше имя">
+                    <input type="email" placeholder="Email" required aria-label="Ваш email">
+                    <textarea placeholder="Сообщение" required aria-label="Ваше сообщение"></textarea>
+                    <button type="submit" aria-label="Отправить сообщение">Отправить</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Бронирование столика -->
+        <section id="booking" aria-labelledby="booking-title">
+            <h2 id="booking-title">Бронирование столика</h2>
+            <form id="booking-form" aria-labelledby="booking-form-title">
+                <h3 id="booking-form-title">Забронируйте столик онлайн</h3>
+                <input type="text" placeholder="Ваше имя" required aria-label="Ваше имя">
+                <input type="tel" placeholder="Телефон" required aria-label="Ваш телефон">
+                <input type="number" placeholder="Количество человек" min="1" max="20" required aria-label="Количество гостей">
+                <input type="datetime-local" required aria-label="Дата и время бронирования">
+                <textarea placeholder="Особые пожелания" aria-label="Особые пожелания"></textarea>
+                <button type="submit" aria-label="Забронировать столик">Забронировать</button>
+            </form>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Часто задаваемые вопросы</h2>
+            <div class="faq-content">
+                <details>
+                    <summary>Можно ли забронировать столик?</summary>
+                    <p>Да, вы можете забронировать столик онлайн через наш сайт или по телефону.</p>
+                </details>
+                <details>
+                    <summary>Есть ли детское меню?</summary>
+                    <p>Да, у нас есть специальное детское меню с разнообразными блюдами.</p>
+                </details>
+                <details>
+                    <summary>Принимаете ли вы банковские карты?</summary>
+                    <p>Да, мы принимаем все основные банковские карты и бесконтактную оплату.</p>
+                </details>
+                <details>
+                    <summary>Есть ли парковка?</summary>
+                    <p>Да, бесплатная парковка доступна для всех гостей ресторана.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section id="newsletter" aria-labelledby="newsletter-title">
+            <h2 id="newsletter-title">Подпишитесь на новости</h2>
+            <form id="newsletter-form" aria-labelledby="newsletter-form-title">
+                <h3 id="newsletter-form-title">Получайте свежие новости и специальные предложения</h3>
+                <input type="email" placeholder="Ваш email" required aria-label="Ваш email для подписки">
+                <button type="submit" aria-label="Подписаться на рассылку">Подписаться</button>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Meat House Steak</h3>
+                <p>Лучшие стейки в Бишкеке с 2020 года</p>
+            </div>
+            <div class="footer-section">
+                <h3>Быстрые ссылки</h3>
+                <ul>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#booking">Бронирование</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Мы в соцсетях</h3>
+                <div class="socials">
+                    <a href="https://www.instagram.com/meathouse.steak" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="https://www.telegram.org" aria-label="Telegram" target="_blank" rel="noopener"><i class="fab fa-telegram-plane" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span itemprop="copyrightYear">2025</span> <span itemprop="copyrightHolder">Meat House Steak</span>. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="#privacy">Политика конфиденциальности</a>
+                <a href="#terms">Условия использования</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie consent -->
+    <div id="cookie-consent" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-description">
+        <div class="cookie-content">
+            <h3 id="cookie-title">Мы используем cookies</h3>
+            <p id="cookie-description">Этот сайт использует cookies для улучшения вашего опыта. Продолжая использовать сайт, вы соглашаетесь с нашей политикой cookies.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" aria-label="Принять cookies">Принять</button>
+                <button id="decline-cookies" aria-label="Отклонить cookies">Отклонить</button>
+            </div>
+        </div>
+    </div>
+
+    <button id="back-to-top" aria-label="Вернуться наверх">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="index.js"></script>
+</body>
+</html>

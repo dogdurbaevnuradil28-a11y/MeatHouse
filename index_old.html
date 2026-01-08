@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meat House Steak - лучшие стейки и традиционная кухня. Меню, бронирование, контакты.">
+    <title>Meat House Steak</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+                <li><a href="#booking">Бронирование</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Главная секция -->
+    <section id="home">
+        <h1>Добро пожаловать в Meat House Steak</h1>
+    </section>
+
+    <!-- Меню -->
+    <section id="menu">
+        <h2>Наше меню</h2>
+        <div class="menu-items">
+            <!-- Пункты меню добавляются динамически -->
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about">
+        <h2>О нас</h2>
+        <p>Meat House Steak - это уютное место, где вы можете насладиться лучшими стейками и традиционной кухней. Мы предлагаем свежие ингредиенты, домашнюю атмосферу и отличное обслуживание. Посетите нас и откройте для себя новые вкусы!</p>
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Интерьер кафе" style="width: 100%; max-width: 600px; border-radius: 8px; margin-top: 1rem;">
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery">
+        <h2>Галерея</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Блюдо 1">
+            <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Блюдо 2">
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Блюдо 3">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?ixlib=rb-4.0.3&auto=format&fit=crop&w=250&q=80" alt="Блюдо 4">
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews">
+        <h2>Отзывы наших гостей</h2>
+        <div class="reviews">
+            <div class="review">
+                <p>"Отличное кафе! Плов просто потрясающий!"</p>
+                <cite>- Анна К.</cite>
+            </div>
+            <div class="review">
+                <p>"Уютная атмосфера и вкусная еда. Рекомендую!"</p>
+                <cite>- Михаил П.</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts">
+        <h2>Контакты</h2>
+        <p><strong>Адрес:</strong> ул. Ленина, 10, Бишкек</p>
+        <p><strong>Телефон:</strong> +996 555 123 456</p>
+        <p><strong>Email:</strong> info@vkus.cafe</p>
+        <p><strong>Часы работы:</strong> Пн-Вс 9:00 - 22:00</p>
+        <h3>Свяжитесь с нами</h3>
+        <form id="contact-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Сообщение" required></textarea>
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <!-- Бронирование столика -->
+    <section id="booking">
+        <h2>Бронирование столика</h2>
+        <form id="booking-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="Телефон" required>
+            <input type="number" placeholder="Количество человек" min="1" required>
+            <input type="datetime-local" required>
+            <button type="submit">Забронировать</button>
+        </form>
+    </section>
+
+<footer>
+    <p>&copy; 2025 Meat House Steak. Все права защищены.</p>
+    <div class="socials">
+        <a href="https://www.facebook.com">Facebook</a>
+        <a href="https://www.instagram.com/meathouse.steak?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">Instagram</a>
+        <a href="https://www.telegram.org">Telegram</a>
+    </div>
+</footer>
+
+<button id="back-to-top" style="position: fixed; bottom: 20px; right: 20px; display: none; background: #333; color: #fff; border: none; padding: 10px; border-radius: 50%; cursor: pointer;">↑</button>
+
+    <script src="index.js"></script>
+</body>
+</html>
